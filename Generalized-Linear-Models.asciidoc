@@ -1,9 +1,0 @@
-== Introduction
-
-=== Linear Models
-
-Models may be broadly classified as *deterministic* or *probabilistic*.
-
-* In a deterministic model, the system outcomes and responses are precisely defined, often by a set of equations. Deterministic models abound in the sciences and engineering; examples include Ohm's law (E=IR), the ideal gas law (PV=nRT), and the first law of thermodynamics (<f dW=J§ dQ). 
-* In probabilistic models, the system outcomes or responses exhibit variability, because the model either contains random elements or is impacted in some way by random forces.
-
