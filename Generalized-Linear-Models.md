@@ -19,5 +19,10 @@ where
 We typically assume that the error term $\varepsilon$ has expected value zero.
 $$ E(y) = \beta_0 + \beta_1x_1 + \beta_2x_2 + · · · + \beta_kx_k $$ 
 
+Linear regression models are used widely for several reasons. 
 
+* First, they are natural approximating polynomials for more complex functional relationships.
+* The second reason for the popularity of linear regression models is that it is straightforward to estimate the unknown parameters $\beta_0,\beta_1,...,\beta_k$.
+* Finally, there is a really nice, elegant, and well-developed statistical theory for the linear model.
 
+### Nonlinear Models
